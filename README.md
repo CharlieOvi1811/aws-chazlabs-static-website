@@ -98,7 +98,7 @@ Case-sensitivity mismatch between the local (case-insensitive) development envir
 
 All folder and file names were normalized to lowercase to match the paths referenced in `index.html`, and the site was redeployed. Images now load correctly on the live Amplify URL.
 
-p align="center">
+<p align="center">
 <img src="images/06.png" alt="path image" width="500">
 </P>
 
