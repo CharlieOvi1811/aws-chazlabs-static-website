@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Support Specialist &amp; Cloud Engineer in Training — Portfolio</title>
+<meta name="description" content="IT Technology Support Specialist with 10+ years of enterprise experience, building toward Cloud Computing and Automation.">
+
+<!--
+  ============================================================
+  EDITOR'S GUIDE — search for "EDIT:" comments to find every
+  spot that needs your real details (company names, dates,
+  project screenshots, links). Everything else is ready to ship.
+  ============================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:        #12181F;
+    --bg-alt:    #0D1319;
+    --panel:     #1B232C;
+    --panel-2:   #212B35;
+    --line:      #2B3745;
+    --ink:       #E7ECF1;
+    --muted:     #8B99A8;
+    --mint:      #4FD1A5;
+    --mint-dim:  rgba(79,209,165,.14);
+    --amber:     #E8A94C;
+    --amber-dim: rgba(232,169,76,.14);
+    --red:       #E8674C;
+
+    --display: 'Space Grotesk', sans-serif;
+    --body:    'IBM Plex Sans', sans-serif;
+    --mono:    'IBM Plex Mono', monospace;
+
+    --maxw: 1120px;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  body::before{
+    content:"";
+    position:fixed; inset:0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:64px 64px;
+    opacity:.06;
+    pointer-events:none;
+    z-index:0;
+  }
+
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; }
+  img{ max-width:100%; display:block; }
+
+  .wrap{ max-width:var(--maxw); margin:0 auto; padding:0 28px; position:relative; z-index:1; }
+
+  ::selection{ background:var(--mint); color:#0D1319; }
+
+  :focus-visible{
+    outline:2px solid var(--mint);
+    outline-offset:3px;
+    border-radius:3px;
+  }
+
+  /* ---------- utility bits ---------- */
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:.72rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--mint);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:6px; height:6px; border-radius:50%;
+    background:var(--mint);
+    box-shadow:0 0 0 3px var(--mint-dim);
+  }
+
+  .status-pill{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    font-family:var(--mono);
+    font-size:.7rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    padding:5px 11px;
+    border-radius:100px;
+    border:1px solid var(--line);
+    color:var(--muted);
+    white-space:nowrap;
+  }
+  .status-pill .dot{ width:6px; height:6px; border-radius:50%; flex:none; }
+  .status-pill.ok{ color:var(--mint); border-color:rgba(79,209,165,.35); background:var(--mint-dim); }
+  .status-pill.ok .dot{ background:var(--mint); animation:pulse 2.2s ease-in-out infinite; }
+  .status-pill.progress{ color:var(--amber); border-color:rgba(232,169,76,.35); background:var(--amber-dim); }
+  .status-pill.progress .dot{ background:var(--amber); }
+  .status-pill.planned{ color:var(--muted); }
+  .status-pill.planned .dot{ background:var(--muted); }
+
+  @keyframes pulse{
+    0%,100%{ box-shadow:0 0 0 0 rgba(79,209,165,.5); }
+    50%{ box-shadow:0 0 0 5px rgba(79,209,165,0); }
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:var(--mono);
+    font-size:.85rem;
+    letter-spacing:.02em;
+    padding:12px 20px;
+    border-radius:8px;
+    border:1px solid var(--line);
+    transition:transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn-primary{ background:var(--mint); color:#0D1319; border-color:var(--mint); font-weight:600; }
+  .btn-primary:hover{ background:#5EE0B4; }
+  .btn-ghost{ color:var(--ink); }
+  .btn-ghost:hover{ border-color:var(--mint); color:var(--mint); }
+
+  section{ position:relative; z-index:1; }
+  .section-pad{ padding:96px 0; }
+  .section-pad-sm{ padding:56px 0; }
+
+  .section-head{ max-width:640px; margin-bottom:52px; }
+  .section-head h2{
+    font-family:var(--display);
+    font-size:clamp(1.7rem,3vw,2.3rem);
+    font-weight:600;
+    margin-top:14px;
+    letter-spacing:-.01em;
+  }
+  .section-head p{ color:var(--muted); margin-top:12px; font-size:1rem; }
+
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
+    .reveal{ opacity:1; transform:none; }
+  }
+
+  /* ---------- header / nav ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    background:rgba(13,19,25,.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+    max-width:var(--maxw); margin:0 auto;
+  }
+  .logo{
+    font-family:var(--mono);
+    font-weight:600;
+    font-size:1rem;
+    color:var(--ink);
+    display:flex; align-items:center; gap:2px;
+  }
+  .logo .caret{ color:var(--mint); }
+  .nav-links{ display:flex; gap:32px; align-items:center; }
+  .nav-links a{
+    font-family:var(--mono);
+    font-size:.82rem;
+    color:var(--muted);
+    letter-spacing:.02em;
+    transition:color .15s ease;
+  }
+  .nav-links a:hover{ color:var(--mint); }
+  .nav-cta{ display:flex; align-items:center; gap:18px; }
+  .nav-toggle{ display:none; }
+
+  @media (max-width:820px){
+    .nav-links{ display:none; }
+    .nav-cta .status-pill{ display:none; }
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:168px 0 80px;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:56px;
+    align-items:center;
+  }
+  .hero-top{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    margin-bottom:22px;
+  }
+  .avatar-frame{
+    position:relative;
+    flex:none;
+    width:104px;
+    height:104px;
+  }
+  .avatar-frame .avatar-placeholder,
+  .avatar-frame img{
+    width:100%;
+    height:100%;
+    border-radius:14px;
+    object-fit:cover;
+  }
+  .avatar-frame .avatar-placeholder{
+    background:var(--panel);
+    border:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    color:var(--muted);
+  }
+  .avatar-frame .avatar-placeholder svg{ width:28px; height:28px; opacity:.7; }
+  .avatar-frame .avatar-placeholder span{
+    font-family:var(--mono);
+    font-size:.6rem;
+    letter-spacing:.06em;
+    text-align:center;
+    line-height:1.3;
+    padding:0 6px;
+  }
+  .avatar-frame img{ border:1px solid var(--line); }
+  .avatar-status{
+    position:absolute;
+    bottom:-5px; right:-5px;
+    width:20px; height:20px;
+    border-radius:50%;
+    background:var(--mint);
+    border:3px solid var(--bg);
+    box-shadow:0 0 0 2px rgba(79,209,165,.25);
+  }
+  /* EDIT: swap the .avatar-placeholder div for
+     <img src="your-photo.jpg" alt="Your Name"> once you have a headshot */
+
+  .hero h1{
+    font-family:var(--display);
+    font-size:clamp(2rem,4vw,3rem);
+    line-height:1.1;
+    font-weight:700;
+    letter-spacing:-.02em;
+    margin-top:10px;
+  }
+  .hero h1 .accent{ color:var(--mint); }
+
+  @media (max-width:560px){
+    .hero-top{ align-items:flex-start; }
+    .avatar-frame{ width:76px; height:76px; }
+  }
+  .hero p.lede{
+    color:var(--muted);
+    font-size:1.08rem;
+    max-width:52ch;
+    margin-bottom:32px;
+  }
+  .hero-actions{ display:flex; gap:14px; flex-wrap:wrap; }
+
+  /* terminal signature element */
+  .terminal{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.6);
+  }
+  .terminal-bar{
+    display:flex; align-items:center; gap:8px;
+    padding:11px 14px;
+    background:var(--panel-2);
+    border-bottom:1px solid var(--line);
+  }
+  .terminal-bar span{ width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .terminal-bar span:nth-child(1){ background:#E8674C; }
+  .terminal-bar span:nth-child(2){ background:#E8A94C; }
+  .terminal-bar span:nth-child(3){ background:#4FD1A5; }
+  .terminal-title{
+    margin-left:8px;
+    font-family:var(--mono);
+    font-size:.72rem;
+    color:var(--muted);
+  }
+  .terminal-body{
+    padding:22px 20px 26px;
+    font-family:var(--mono);
+    font-size:.86rem;
+    line-height:1.8;
+    min-height:250px;
+  }
+  .terminal-body .prompt{ color:var(--mint); }
+  .terminal-body .line{ color:var(--ink); white-space:pre-wrap; }
+  .terminal-body .out-label{ color:var(--muted); }
+  .terminal-body .out-val{ color:var(--ink); }
+  .terminal-body .out-tag{ color:var(--amber); }
+  .cursor{
+    display:inline-block;
+    width:7px; height:1em;
+    background:var(--mint);
+    vertical-align:text-bottom;
+    animation:blink 1s step-end infinite;
+  }
+  @keyframes blink{ 50%{ opacity:0; } }
+
+  /* ---------- stat strip ---------- */
+  .stat-strip{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+  }
+  .stat{
+    padding:26px 22px;
+    border-left:1px solid var(--line);
+    background:var(--panel);
+  }
+  .stat:first-child{ border-left:none; }
+  .stat-num{
+    font-family:var(--display);
+    font-size:2rem;
+    font-weight:700;
+    color:var(--mint);
+    line-height:1;
+  }
+  .stat-label{
+    font-family:var(--mono);
+    font-size:.72rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-top:10px;
+  }
+  @media (max-width:760px){
+    .stat-strip{ grid-template-columns:1fr 1fr; }
+    .stat{ border-left:none; border-top:1px solid var(--line); }
+    .stat:nth-child(1),.stat:nth-child(2){ border-top:none; }
+    .stat:nth-child(odd){ border-right:1px solid var(--line); }
+  }
+
+  /* ---------- about ---------- */
+  .about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:48px;
+    align-items:start;
+  }
+  .about-grid p{ color:var(--muted); margin-bottom:16px; }
+  .about-grid p strong{ color:var(--ink); font-weight:600; }
+  .quote-card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-left:3px solid var(--mint);
+    border-radius:10px;
+    padding:26px 26px;
+    font-family:var(--display);
+    font-size:1.25rem;
+    font-weight:500;
+    line-height:1.5;
+  }
+
+  /* ---------- experience: incident-log timeline ---------- */
+  .log{ border-top:1px solid var(--line); }
+  .ticket{
+    display:grid;
+    grid-template-columns:120px 1fr;
+    gap:28px;
+    padding:34px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .ticket-id{
+    font-family:var(--mono);
+    color:var(--muted);
+    font-size:.82rem;
+    padding-top:4px;
+  }
+  .ticket-id .num{ color:var(--ink); display:block; font-size:.95rem; margin-bottom:6px; }
+  .ticket-head{
+    display:flex; flex-wrap:wrap; align-items:baseline; gap:12px;
+    margin-bottom:10px;
+  }
+  .ticket-head h3{
+    font-family:var(--display);
+    font-size:1.2rem;
+    font-weight:600;
+  }
+  .ticket-meta{
+    font-family:var(--mono);
+    font-size:.78rem;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .ticket ul{ display:grid; gap:8px; }
+  .ticket li{
+    color:var(--muted);
+    font-size:.95rem;
+    padding-left:18px;
+    position:relative;
+  }
+  .ticket li::before{
+    content:"›";
+    position:absolute; left:0; top:0;
+    color:var(--mint);
+    font-weight:600;
+  }
+  @media (max-width:640px){
+    .ticket{ grid-template-columns:1fr; gap:10px; }
+  }
+
+  /* ---------- skills ---------- */
+  .skills-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+  }
+  .skill-card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:24px 24px 22px;
+  }
+  .skill-card h3{
+    font-family:var(--mono);
+    font-size:.78rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--mint);
+    margin-bottom:16px;
+  }
+  .tag-row{ display:flex; flex-wrap:wrap; gap:9px; }
+  .tag{
+    font-family:var(--mono);
+    font-size:.78rem;
+    color:var(--ink);
+    background:var(--panel-2);
+    border:1px solid var(--line);
+    padding:6px 11px;
+    border-radius:6px;
+  }
+  .skill-card.future{
+    grid-column:1 / -1;
+    border-style:dashed;
+    border-color:rgba(232,169,76,.4);
+    background:linear-gradient(180deg, rgba(232,169,76,.05), transparent);
+  }
+  .skill-card.future h3{ color:var(--amber); }
+  .skill-card.future .tag{ border-color:rgba(232,169,76,.3); }
+  @media (max-width:720px){ .skills-grid{ grid-template-columns:1fr; } }
+
+  /* ---------- projects ---------- */
+  .project-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:26px;
+  }
+  .project-card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+    display:flex; flex-direction:column;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .project-card:hover{ border-color:var(--mint); transform:translateY(-3px); }
+
+  .project-thumb{
+    aspect-ratio:16/9;
+    background:
+      repeating-linear-gradient(135deg, var(--panel-2) 0 12px, var(--bg-alt) 12px 24px);
+    border-bottom:1px solid var(--line);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:8px;
+    color:var(--muted);
+    position:relative;
+  }
+  .project-thumb svg{ width:34px; height:34px; opacity:.6; }
+  .project-thumb span{
+    font-family:var(--mono);
+    font-size:.72rem;
+    letter-spacing:.04em;
+  }
+  /* EDIT: to swap a placeholder for a real screenshot, replace the
+     .project-thumb div's contents with: <img src="your-image.png" alt="..."> */
+
+  .project-body{ padding:22px 22px 24px; display:flex; flex-direction:column; gap:12px; flex:1; }
+  .project-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
+  .project-body h3{ font-family:var(--display); font-size:1.08rem; font-weight:600; }
+  .project-body p{ color:var(--muted); font-size:.92rem; flex:1; }
+  .project-links{ display:flex; gap:16px; margin-top:4px; }
+  .project-links a{
+    font-family:var(--mono);
+    font-size:.78rem;
+    color:var(--mint);
+    border-bottom:1px solid transparent;
+  }
+  .project-links a:hover{ border-color:var(--mint); }
+
+  @media (max-width:760px){ .project-grid{ grid-template-columns:1fr; } }
+
+  /* ---------- contact ---------- */
+  .contact-panel{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:56px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+  }
+  .contact-panel h2{
+    font-family:var(--display);
+    font-size:clamp(1.5rem,3vw,2.1rem);
+    font-weight:600;
+    max-width:20ch;
+  }
+  .contact-links{ display:flex; gap:14px; flex-wrap:wrap; }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:32px 0;
+  }
+  .footer-row{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+    font-family:var(--mono); font-size:.78rem; color:var(--muted);
+  }
+
+  @media (max-width:900px){
+    .hero{ grid-template-columns:1fr; padding-top:140px; }
+    .about-grid{ grid-template-columns:1fr; }
+  }
+  .project-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .project-gallery img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#top" class="logo"><span class="caret">&gt;</span>Chaz-Labs</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <span class="status-pill ok"><span class="dot"></span>Open to work</span>
+      <a href="#contact" class="btn btn-primary">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero wrap">
+    <div>
+      <div class="hero-top reveal">
+        <!-- EDIT: replace this .avatar-placeholder div with
+             <img src="your-photo.jpg" alt="Your Name"> for a real headshot -->
+        <div class="avatar-frame">
+          <img src="images/my-picture.png" alt="Chaz">
+           <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+          
+          </div>
+          <span class="avatar-status" aria-hidden="true"></span>
+        </div>
+        <div>
+          <span class="eyebrow">IT Support → Cloud &amp; Automation</span>
+          <h1>I keep enterprise teams running — and I'm building what runs <span class="accent">next</span>.</h1>
+        </div>
+      </div>
+      <p class="lede">
+        IT Technology Support Specialist with 10+ years resolving high-volume tickets, supporting
+        Microsoft 365 environments, and helping enterprise employees stay productive. Now scaling
+        into Cloud Computing, Python, and automation.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="terminal reveal">
+      <div class="terminal-bar">
+        <span></span><span></span><span></span>
+        <span class="terminal-title">whoami — bash</span>
+      </div>
+      <div class="terminal-body" id="typeTarget"></div>
+    </div>
+  </section>
+
+  <!-- ================= STAT STRIP ================= -->
+  <div class="wrap section-pad-sm reveal">
+    <div class="stat-strip">
+      <div class="stat">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Years in enterprise IT</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">1000s</div>
+        <div class="stat-label">Tickets resolved</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Platforms supported</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">1</div>
+        <div class="stat-label">Engineer in the making</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section-pad wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="eyebrow">About</span>
+        <h2 style="font-family:var(--display); font-size:clamp(1.5rem,3vw,2rem); font-weight:600; margin:16px 0 20px;">
+          Ten years of keeping people productive.
+        </h2>
+        <p>
+          I'm an <strong>IT Technology Support Specialist</strong> with over a decade of experience
+          helping enterprise employees solve technical challenges and stay productive. I specialize
+          in remote technical support, seamless customer experiences, and high-volume ticket
+          resolution across Microsoft 365, Windows, and enterprise-level applications.
+        </p>
+        <p>
+          I'm currently scaling that expertise into <strong>Cloud Computing and automation</strong> —
+          building hands-on projects with AWS, Microsoft Azure, Python, GitHub, and automation
+          tooling, with an eye toward end-user experience and the digital workplace of tomorrow.
+        </p>
+      </div>
+      <div class="reveal quote-card">
+        “Great IT support goes beyond fixing issues — it's about empowering people, simplifying
+        complex technology, and continuously improving the digital workplace experience.”
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section-pad wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Experience</span>
+      <h2>Incident log</h2>
+      <p>A running record of the roles where I've kept enterprise systems — and the people using them — running smoothly.</p>
+    </div>
+
+    <div class="log">
+
+      <!-- EDIT: replace company name, dates, and bullets with your real work history for each role below -->
+      <div class="ticket reveal">
+        <div class="ticket-id">
+          <span class="num">#001</span>
+          Previous
+        </div>
+        <div>
+          <div class="ticket-head">
+            <h3>IT Technology Support Specialist</h3>
+            <span class="status-pill ok"><span class="dot"></span>Current</span>
+          </div>
+          <div class="ticket-meta">Company Name — TheITSupportCenter llc &nbsp;•&nbsp; January 2017 – March 2024</div>
+          <ul>
+            <li>Resolved high-volume tickets across Microsoft 365, Windows 10/11, and enterprise line-of-business applications</li>
+            <li>Administered Active Directory, MFA enrollment, and VPN connectivity for a distributed workforce</li>
+            <li>Supported SAP, JD Edwards, Workday, Kronos, and AS400 end users across departments</li>
+            <li>Built Power Automate flows to cut down repetitive manual ticket work</li>
+            <li>Outlook configuration and troubleshooting</li>
+            <li>SharePoint Online support and administration</li>
+            <li>Password reset and account unlock requests across multiple environments
+            <li>Network printer management and troubleshooting</li> 
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- EDIT: add / edit additional roles here, copying this block -->
+      <div class="ticket reveal">
+        <div class="ticket-id">
+          <span class="num">#002</span>
+          Previous
+        </div>
+        <div>
+          <div class="ticket-head">
+            <h3>Team Leader</h3>
+            <span class="status-pill planned"><span class="dot"></span>Resolved</span>
+          </div>
+          <div class="ticket-meta">TelePerformance CR— BlackBerry BES &nbsp;•&nbsp; January 2011 – February 2016</div>
+          <ul>
+            <li>Guide and train agents with BlackBerry Enterprise Solutions Troubleshooting</li>
+            <li>Coach Agents on Processes & Procedures</li>
+            <li>Review & Coach Agents to meet KPI & SLAS</li>
+            <li>Monitor and develop action plans to attack Demeanor KPIS</li>
+            <li>Meet with clients to Processes & Procedures, Metrics Revision & Adjustment Requests</li>
+            <li>Handle Internal & External Escalations</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ticket reveal">
+        <div class="ticket-id">
+          <span class="num">#003</span>
+          Most Recent
+        </div>
+        <div>
+          <div class="ticket-head">
+            <h3>Revenue Cycle & Pre-Registration Specialist</h3>
+            <span class="status-pill planned"><span class="dot"></span>Resolved</span>
+          </div>
+          <div class="ticket-meta">HealthPrime Inc — BalladHealth Network &nbsp;•&nbsp; August 2024 – July 2026</div>
+          <ul>
+            <li>Managed 55+ patient calls daily, consistently meeting productivity and service-level expectations.
+            <li>Maintained Average Handle Time (AHT) below 5 minutes while ensuring accuracy and quality of patient interactions.</li>  
+            <li>Achieved and sustained Quality Assurance (QA) scores above 95% through adherence to departmental policies, procedures, and compliance standards.</li>
+            <li>Maintained 100% Customer Satisfaction (CSAT) by providing exceptional patient support, issue resolution, and financial guidance.</li>
+            <li>Completed patient pre-registration and registration processes, ensuring accurate collection and verification of demographic, insurance, and financial information.</li>
+            <li>Verified insurance eligibility, benefits, coverage, referrals, and authorization requirements for scheduled services.</li>
+            <li>Generated and communicated patient cost estimates based on insurance benefits and contracted rates.</li>
+            <li>Educated patients regarding financial responsibility, payment options, and available financial assistance programs.</li>
+            <li>Documented patient interactions accurately within EPIC and revenue cycle management systems.</li>
+            <li>Collaborated with scheduling, clinical, billing, and revenue cycle teams to ensure accounts were financially cleared prior to service.</li>
+            <li>Identified and resolved account discrepancies to prevent claim denials and reimbursement delays.</li>
+            <li>Maintained strict compliance with HIPAA, patient confidentiality requirements, and organizational policies.</li>
+            <li>Demonstrated strong attention to detail, problem-solving, communication, and customer service skills in a fast-paced healthcare environment.</li>
+            <li>Escalated and tracked complex issues through resolution across enterprise platforms</li>
+            <li>Documented recurring issues to speed up future troubleshooting</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section-pad wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Technical Expertise</span>
+      <h2>Systems I keep online</h2>
+      <p>Core enterprise tooling I support day to day, and the cloud &amp; automation stack I'm actively building toward.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3>Core Productivity</h3>
+        <div class="tag-row">
+          <span class="tag">M365</span><span class="tag">Outlook</span><span class="tag">Teams</span>
+          <span class="tag">SharePoint Online</span><span class="tag">OneDrive</span>
+          <span class="tag">Excel</span><span class="tag">Power Automate</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Identity &amp; Access</h3>
+        <div class="tag-row">
+          <span class="tag">Active Directory</span><span class="tag">MFA</span><span class="tag">VPN Connectivity</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>OS &amp; Networking</h3>
+        <div class="tag-row">
+          <span class="tag">Windows 10</span><span class="tag">Windows 11</span>
+          <span class="tag">Network Connectivity</span><span class="tag">Printer / Scanner Config</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3>Enterprise Platforms</h3>
+        <div class="tag-row">
+          <span class="tag">SAP</span><span class="tag">JD Edwards</span><span class="tag">Workday</span>
+          <span class="tag">Kronos</span><span class="tag">AS400</span>
+        </div>
+      </div>
+
+      <div class="skill-card future reveal">
+        <h3>⚡ In progress — Cloud &amp; Automation</h3>
+        <div class="tag-row">
+          <span class="tag">AWS</span><span class="tag">Microsoft Azure</span><span class="tag">Python</span>
+          <span class="tag">GitHub</span><span class="tag">Automation Tools</span>
+          <span class="tag">AI Tools: Claude-ChatGPT-Gemini-OLLAMA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section-pad wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>Deployment log</h2>
+      <p>Hands-on builds from my move into cloud and automation. Swap in real screenshots as each project ships.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- EDIT: replace each .project-thumb block's contents with <img src="..." alt="..."> when you have a real screenshot -->
+      <div class="project-card reveal">
+        <div class="project-gallery">
+        <img src="images/project1/shot1.png" alt="AWS Hosted HTML- -AWS diagram">
+        <img src="images/project1/shot2.png" alt="AWS Hosted HTML- - Cloudshell folder view">
+        <img src="images/project1/shot3.png" alt="AWS Hosted HTML- - s3 files">
+        <img src="images/project1/shot4.png" alt="AWS Hosted HTML- - amplify deploye">
+        <img src="images/project1/shot5.png" alt="AWS Hosted HTML- - final result">
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>AWS Hosted HTML</h3>
+            <span class="status-pill progress"><span class="dot"></span>Deployed</span>
+          </div>
+          <p>his project demonstrates how to deploy a secure, scalable static website using AWS cloud services. It solves the need for reliable, low-cost web hosting while 
+            showcasing hands-on experience with HTML, CSS, Amazon S3, CloudFront, Route 53, and AWS Certificate Manager</p>
+          <div class="project-links">
+            <a href="#">GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-gallery">
+        <img src="images/project2/shot1.png" alt="Chaz Coffee Shop- -Greeting Customer">
+        <img src="images/project2/shot2.png" alt="Chaz Coffee Shop- - Ordering Menu">
+        <img src="images/project2/shot3.png" alt="Chaz Coffee Shop- - Check evil status">
+        <img src="images/project2/shot4.png" alt="Chaz Coffee Shop- - order summary">
+        <img src="images/project2/shot5.png" alt="Chaz Coffee Shop- - Ticket Summary">
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>Chaz_Coffee_Shop</h3>
+            <span class="status-pill ok"><span class="dot"></span>Deployed</span>
+          </div>
+          <p>A beginner-friendly Python console application that simulates a coffee shop ordering experience, print() / input()	Greeting, prompts throughout
+             Variables & f-strings	Name, prices, receipt output
+             Dictionary	menu_prices for O(1) price lookup
+             if / elif / else	Evil status check, whipped cream choice
+             or / and operators	Multi-name check, evil + good deeds combo
+             while loop	Ordering loop with continue and graceful exit
+             Input validation	Checks if order exists in menu_prices
+             Arithmetic	Subtotal, tax, service fee, grand total.</p>
+          <div class="project-links">
+            <a href="https://github.com/CharlieOvi1811/Chaz-Coffee_Shop" target="_blank"
+            >GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </div>
+      </div>
+
+        <div class="project-card reveal">
+        <div class="project-gallery">
+        <img src="images/project3/shot1.png" alt="Kajuna Burger- -Greeting Customer">
+        <img src="images/project3/shot2.png" alt="Kajuna Burger- - Ordering Menu">
+        <img src="images/project3/shot3.png" alt="Kajuna Burger- - order summary">
+        <img src="images/project3/shot4.png" alt="Kajuna Burger- - Ticket Summary">
+        <img src="images/project3/shot5.png" alt="Kajuna Burger- - Thank you message">
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>Big Kajuna Burger Ordering System</h3>
+            <span class="status-pill planned"><span class="dot"></span>Planned</span>
+          </div>
+          <p>A lightweight, interactive command-line terminal application written in Python. It allows restaurant customers to browse a categorized food menu, 
+            place customized orders with validation, and view an itemized receipt including taxes and fees</p>
+          <div class="project-links">
+            <a href="https://github.com/CharlieOvi1811/Big-Kajuna-Burger-Ordering-System" target="_blank"
+            >GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </div>
+      </div>
+
+        <div class="project-card reveal">
+        <div class="project-thumb">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          <span>PROJECT SCREENSHOT</span>
+        </div>
+        <div class="project-body">
+          <div class="project-top">
+            <h3>3CX sip trunk- AWS connect - Call Center</h3>
+            <span class="status-pill progress"><span class="dot"></span>In progress</span>
+          </div>
+          <p>Short description placeholder — an AWS-hosted project (this portfolio counts!) with a note on architecture.</p>
+          <div class="project-links">
+            <a href="#">GitHub →</a>
+            <a href="#">Live demo →</a>
+          </div>
+        </div>
+      </div>
+          
+
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section-pad wrap">
+    <div class="contact-panel reveal">
+      <h2>Let's connect — I'm always open to networking in IT Support, Cloud, and the Digital Workplace.</h2>
+      <div class="contact-links">
+        <!-- EDIT: replace with your real email / profile links -->
+        <a href="mailto:carlosoviedo1811@gmail.com" class="btn btn-primary">Email me</a>
+        <a href="https://linkedin.com/in/carlos-oviedo-5087732a6" class="btn btn-ghost">LinkedIn</a>
+        <a href="https://github.com/CharlieOvi1811" class="btn btn-ghost"
+        >GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© <span id="year"></span> Carlos Oviedo "Chaz" — Built &amp; hosted on AWS</span>
+    <span class="status-pill ok"><span class="dot"></span>All systems operational</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal-on-scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    },{ threshold:0.12 });
+    revealEls.forEach(el=>io.observe(el));
+  } else {
+    revealEls.forEach(el=>el.classList.add('is-visible'));
+  }
+
+  // Terminal typing effect
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const target = document.getElementById('typeTarget');
+
+  const outputLines = [
+    { label: 'name',       value: 'Your Name' },
+    { label: 'title',      value: 'IT Technology Support Specialist' },
+    { label: 'experience', value: '10+ years, enterprise environments' },
+    { label: 'core_stack', value: 'M365 · Windows 10/11 · Active Directory · MFA' },
+    { label: 'platforms',  value: 'SAP · JD Edwards · Workday · Kronos · AS400' },
+    { label: 'building',   value: 'AWS · Azure · Python · Automation', tag:true },
+    { label: 'status',     value: 'open_to_work = true' }
+  ];
+
+  function buildOutputHTML(){
+    return outputLines.map(l=>{
+      const valClass = l.tag ? 'out-val' : 'out-val';
+      return `<div class="line"><span class="out-label">${l.label}:</span> <span class="${valClass}">${l.value}</span></div>`;
+    }).join('');
+  }
+
+  async function typeSequence(){
+    const cmd = 'whoami --verbose';
+    target.innerHTML = `<span class="prompt">$ </span><span class="line" id="cmdLine"></span>`;
+    const cmdLine = document.getElementById('cmdLine');
+
+    if(prefersReduced){
+      cmdLine.textContent = cmd;
+      target.innerHTML += buildOutputHTML() + `<div class="line"><span class="prompt">$ </span><span class="cursor"></span></div>`;
+      return;
+    }
+
+    for(let i=0;i<cmd.length;i++){
+      cmdLine.textContent += cmd[i];
+      await new Promise(r=>setTimeout(r, 32));
+    }
+    cmdLine.innerHTML += '<span class="cursor"></span>';
+    await new Promise(r=>setTimeout(r, 450));
+
+    const out = document.createElement('div');
+    target.appendChild(out);
+    document.querySelector('#typeTarget .cursor')?.remove();
+
+    for(const l of outputLines){
+      await new Promise(r=>setTimeout(r, 160));
+      const row = document.createElement('div');
+      row.className = 'line';
+      row.innerHTML = `<span class="out-label">${l.label}:</span> <span class="out-val">${l.value}</span>`;
+      out.appendChild(row);
+    }
+
+    await new Promise(r=>setTimeout(r, 200));
+    const finalPrompt = document.createElement('div');
+    finalPrompt.className = 'line';
+    finalPrompt.innerHTML = `<span class="prompt">$ </span><span class="cursor"></span>`;
+    target.appendChild(finalPrompt);
+  }
+
+  typeSequence();
+</script>
+
+</body>
+</html>
